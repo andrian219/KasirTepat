@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Logo KasirTepat" width="140">
+</p>
+
 # KasirTepat
 
 <p align="center">
