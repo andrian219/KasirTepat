@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://kasir.riellabs.web.id"><img src="https://img.shields.io/badge/Buka_Aplikasi-Langsung-1DB954?style=for-the-badge" alt="Buka aplikasi" height="40"></a>
+  <a href="https://trakteer.id/riel283"><img src="https://img.shields.io/badge/Dukung_di-Trakteer-BF1E2E?style=for-the-badge" alt="Dukung di Trakteer" height="40"></a>
 </p>
 
 KasirTepat adalah aplikasi kasir (point of sale) berbasis web untuk toko kecil. Aplikasi ini berjalan sepenuhnya di Cloudflare: halaman statis di Pages, API di Worker, dan data di D1 (SQLite). Aplikasi dapat digunakan langsung dari peramban telepon genggam tanpa pemasangan.
