@@ -1,5 +1,13 @@
 # KasirTepat
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-blue.svg" alt="Lisensi MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://kasir.riellabs.web.id"><img src="https://img.shields.io/badge/Buka_Aplikasi-Langsung-1DB954?style=for-the-badge" alt="Buka aplikasi" height="40"></a>
+</p>
+
 KasirTepat adalah aplikasi kasir (point of sale) berbasis web untuk toko kecil. Aplikasi ini berjalan sepenuhnya di Cloudflare: halaman statis di Pages, API di Worker, dan data di D1 (SQLite). Aplikasi dapat digunakan langsung dari peramban telepon genggam tanpa pemasangan.
 
 Alamat langsung: https://kasir.riellabs.web.id
@@ -25,3 +33,7 @@ Alamat langsung: https://kasir.riellabs.web.id
 ## Catatan
 
 Tidak ada rahasia di repositori ini. Garam kata sandi merupakan *secret* di Cloudflare Worker, dan kunci API Brevo disimpan di basis data lalu diatur dari halaman Pengaturan aplikasi. Keduanya tidak pernah dimasukkan ke dalam kode.
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah Lisensi MIT. Lihat berkas [LICENSE](LICENSE) untuk keterangan lengkap.
