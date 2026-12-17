@@ -1,41 +1,27 @@
 # KasirTepat
 
-Aplikasi kasir (point of sale) berbasis web untuk toko kecil. Berjalan
-sepenuhnya di Cloudflare: halaman statis di Pages, API di Worker, data di
-D1 (SQLite). Dipakai langsung dari browser HP — tanpa instalasi.
+KasirTepat adalah aplikasi kasir (point of sale) berbasis web untuk toko kecil. Aplikasi ini berjalan sepenuhnya di Cloudflare: halaman statis di Pages, API di Worker, dan data di D1 (SQLite). Aplikasi dapat digunakan langsung dari peramban telepon genggam tanpa pemasangan.
 
-Live: https://kasir.riellabs.web.id
+Alamat langsung: https://kasir.riellabs.web.id
 
 ## Fitur
 
-- **Login akun** dengan dua peran: Kasir dan Pemilik, plus kode pemulihan
-  sekali pakai bila Pemilik lupa kata sandi.
-- **Penjualan offline** — transaksi tersimpan di perangkat dan tersinkron
-  sendiri saat internet kembali; stok berkurang otomatis, transaksi yang
-  dibatalkan mengembalikan stok.
-- **Barcode** — pindai memakai kamera HP, atau scanner USB/Bluetooth yang
-  berjalan sebagai keyboard (mode HID).
-- **Struk PDF** dibuat di dalam aplikasi tanpa pustaka luar, lalu dibagikan
-  sebagai berkas lewat WhatsApp.
-- **Struk via email** — pemilik mendaftarkan email pengirim tokonya sendiri
-  (layanan Brevo, kunci API milik toko, tersimpan di server) dan pembeli
-  menerima struk PDF langsung di inbox-nya.
-- **QRIS** — foto kode QRIS milik toko diunggah dari Pengaturan dan tampil
-  di layar pembayaran; pembayaran dikonfirmasi manual oleh kasir.
-- **Rekap penjualan** per hari untuk Pemilik, dan pengelolaan akun
-  pengguna dari dalam aplikasi.
+- **Masuk dengan akun** dalam dua peran, yaitu Kasir dan Pemilik, dilengkapi kode pemulihan sekali pakai apabila Pemilik lupa kata sandi.
+- **Penjualan luring** — transaksi tersimpan di perangkat dan tersinkron secara otomatis ketika koneksi internet kembali; stok berkurang secara otomatis, dan transaksi yang dibatalkan mengembalikan stok.
+- **Kode batang (barcode)** — pemindaian menggunakan kamera telepon genggam, atau pemindai USB/Bluetooth yang berfungsi sebagai papan ketik (mode HID).
+- **Struk PDF** dibuat di dalam aplikasi tanpa pustaka luar, kemudian dibagikan sebagai berkas melalui WhatsApp.
+- **Struk melalui email** — pemilik mendaftarkan alamat email pengirim tokonya sendiri (layanan Brevo, kunci API milik toko, tersimpan di server) dan pembeli menerima struk PDF langsung di kotak masuknya.
+- **QRIS** — foto kode QRIS milik toko diunggah dari Pengaturan dan ditampilkan di layar pembayaran; pembayaran dikonfirmasi secara manual oleh kasir.
+- **Rekap penjualan** per hari untuk Pemilik, serta pengelolaan akun pengguna dari dalam aplikasi.
 
-## Isi repo
+## Isi Repositori
 
 - `situs/index.html` — seluruh aplikasi kasir (satu berkas).
 - `worker.js` — API Worker `kasir-api` (rute `kasir.riellabs.web.id/api*`).
-- `buat_db.py` — skema database D1 (barang, transaksi, detail, pengaturan,
-  akun, sesi).
-- `deploy_kasir.py` — skrip deploy Worker.
-- `kasir-config.contoh.json` — contoh berkas konfigurasi (ID database D1).
+- `buat_db.py` — skema basis data D1 (barang, transaksi, detail, pengaturan, akun, sesi).
+- `deploy_kasir.py` — skrip penerapan Worker.
+- `kasir-config.contoh.json` — contoh berkas konfigurasi (ID basis data D1).
 
 ## Catatan
 
-Tidak ada rahasia di repo ini. Garam kata sandi adalah *secret* di
-Cloudflare Worker, dan kunci API Brevo disimpan di database lalu diatur
-dari halaman Pengaturan aplikasi — keduanya tidak pernah masuk ke kode.
+Tidak ada rahasia di repositori ini. Garam kata sandi merupakan *secret* di Cloudflare Worker, dan kunci API Brevo disimpan di basis data lalu diatur dari halaman Pengaturan aplikasi. Keduanya tidak pernah dimasukkan ke dalam kode.
