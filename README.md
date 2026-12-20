@@ -20,13 +20,13 @@ Direct address: https://kasir.riellabs.web.id
 
 ## Features
 
-- **Account sign-in** in two roles, Cashier and Owner, complete with a one-time recovery code if the Owner forgets the password.
-- **Offline sales** — transactions are stored on the device and synchronise automatically when the internet connection returns; stock decreases automatically, and cancelled transactions restore stock.
+- **Account sign-in** in two roles, Cashier and Owner, complete with a one-time recovery code if the owner forgets the password.
+- **Offline sales** — transactions are stored on the device and synchronise automatically when the internet connection is restored; stock decreases automatically, and cancelled transactions restore stock.
 - **Barcodes** — scanning using the mobile phone camera, or a USB/Bluetooth scanner that works as a keyboard (HID mode).
 - **PDF receipts** created within the application without external libraries, then shared as a file through WhatsApp.
 - **Receipts by email** — the owner registers the shop's own sender email address (Brevo service, the shop's API key, stored on the server) and the buyer receives the PDF receipt directly in their inbox.
 - **QRIS** — a photo of the shop's QRIS code is uploaded from Settings and displayed on the payment screen; payment is confirmed manually by the cashier.
-- **Daily sales summaries** for the Owner, as well as user account management from within the application.
+- **Daily sales summaries** for the owner, as well as user account management from within the application.
 
 ## Repository Contents
 
