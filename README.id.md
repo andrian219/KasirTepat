@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
 
 <p align="center">
-  <img src="docs/logo.svg" alt="Logo KasirTepat" width="140">
+  <img src="docs/logo.png" alt="Logo KasirTepat" width="140">
 </p>
 
 # KasirTepat
